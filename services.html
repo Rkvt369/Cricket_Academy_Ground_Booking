@@ -11,18 +11,16 @@
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
   <style>
     .page-header {
-      padding: 160px 0 80px;
+      height: 600px; padding-top: 80px; display: flex; flex-direction: column; justify-content: center;
       text-align: center;
-      background: #F1F5F9;
-      border-bottom: 1px solid #E2E8F0;
+      background: linear-gradient(to bottom, rgba(7, 17, 31, 0.2), rgba(7, 17, 31, 0.5)), url('assets/images/service-banner.jpg') no-repeat center top/cover !important;
+      border-bottom: 1px solid var(--border-color);
     }
-
     .page-header h1 {
-      color: #0F172A;
+      color: #FFFFFF !important;
     }
-
     .page-header p.text-secondary {
-      color: #475569;
+      color: rgba(255, 255, 255, 0.8) !important;
     }
 
     @media (min-width: 1025px) {
@@ -51,7 +49,7 @@
   <nav class="navbar">
     <div class="container">
       <a href="index.html" class="logo">
-        <i class="ph ph-baseball logo-icon"></i>
+        <i class="ph ph-shield-star logo-icon"></i>
         <span>CricElite</span>
       </a>
 
@@ -77,6 +75,7 @@
         <a href="coaches.html" class="nav-link ">Coaches</a>
         <a href="gallery.html" class="nav-link ">Gallery</a>
         <a href="contact.html" class="nav-link ">Contact</a>
+        <a href="dashboard.html" class="nav-link ">Dashboard</a>
 
         <!-- Mobile-only actions inside hamburger -->
         <div class="mobile-nav-actions mobile-only">
@@ -86,9 +85,8 @@
           <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL">
             <i class="ph ph-arrows-left-right"></i>
           </button>
-          <a href="dashboard.html" class="icon-btn" aria-label="Dashboard">
-            <i class="ph ph-squares-four"></i>
-          </a>
+          
+          <a href="login.html" class="btn btn-secondary" style="margin-right: 8px;">Login</a>
           <a href="register.html" class="btn btn-primary">Sign Up</a>
         </div>
       </div>
@@ -101,10 +99,9 @@
         <button class="icon-btn rtl-toggle-btn" aria-label="Toggle RTL">
           <i class="ph ph-arrows-left-right"></i>
         </button>
-        <a href="dashboard.html" class="icon-btn" aria-label="Dashboard">
-          <i class="ph ph-squares-four"></i>
-        </a>
-        <a href="register.html" class="btn btn-primary">Sign Up</a>
+        
+        <a href="login.html" class="btn btn-secondary" style="margin-right: 8px;">Login</a>
+          <a href="register.html" class="btn btn-primary">Sign Up</a>
       </div>
 
       <button class="icon-btn mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
@@ -311,7 +308,7 @@
       <div class="footer-top">
         <div class="footer-col">
           <a href="index.html" class="logo mb-2">
-            <i class="ph ph-baseball logo-icon"></i>
+            <i class="ph ph-shield-star logo-icon"></i>
             <span>CricElite</span>
           </a>
           <p class="mt-2 text-secondary">A professional cricket ecosystem combining elite<br>sports performance, stadium-grade experiences,<br>and modern digital booking technology.</p>

@@ -301,11 +301,15 @@
       }
 
       .dashboard-body {
-        padding: 20px;
+        padding: 100px 20px 20px 20px; /* offset fixed header */
       }
 
       .topbar {
         padding: 0 20px;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;
       }
 
       .dashboard-mobile-logo {
@@ -367,7 +371,7 @@
     <aside class="sidebar">
       <div class="sidebar-header d-flex align-center justify-between">
         <a href="index.html" class="logo">
-          <i class="ph ph-baseball logo-icon"></i>
+          <i class="ph ph-shield-star logo-icon"></i>
           <span>CricElite</span>
         </a>
         <button class="icon-btn" id="sidebar-close" aria-label="Close Sidebar" style="display: none; font-size: 24px;">
@@ -411,7 +415,7 @@
         <div class="topbar-left d-flex align-center" style="gap: 16px;">
           <!-- Mobile logo, shown only on mobile/tablet view -->
           <a href="index.html" class="logo dashboard-mobile-logo" style="display: none;">
-            <i class="ph ph-baseball logo-icon"></i>
+            <i class="ph ph-shield-star logo-icon"></i>
             <span>CricElite</span>
           </a>
           <!-- Desktop title, hidden on mobile/tablet view -->

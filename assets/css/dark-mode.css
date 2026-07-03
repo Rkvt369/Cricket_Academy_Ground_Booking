@@ -8,8 +8,8 @@ body.light-mode {
   --primary-bg: #F8FAFC;
   --secondary-bg: #E2E8F0;
   --card-bg: #FFFFFF;
-  --text-primary: #07111F;
-  --text-secondary: #475569;
+  --text-primary: #000000;
+  --text-secondary: #1E293B;
   --border-color: rgba(0, 0, 0, 0.08);
   --glow-effect: rgba(0, 194, 122, 0.1);
 }
@@ -38,18 +38,11 @@ body.light-mode .card:hover {
 }
 
 /* Page Header styling for Light Mode */
-body.light-mode .page-header {
-  background: #F1F5F9 !important;
-  border-bottom: 1px solid #E2E8F0 !important;
-}
 
-body.light-mode .page-header h1 {
-  color: #0F172A !important;
-}
 
-body.light-mode .page-header p.text-secondary {
-  color: #475569 !important;
-}
+
+
+
 
 /* Mobile Navigation menu background for Light Mode */
 @media (max-width: 1024px) {
